@@ -1,0 +1,15 @@
+    <item>
+      <title>Sotto 0.3.11</title>
+      <pubDate>Sun, 06 Dec 2026 18:37:09 +0000</pubDate>
+      <sparkle:version>0.3.11</sparkle:version>
+      <sparkle:shortVersionString>0.3.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>If The Almanac is installed, Settings › Data has a new switch: Share history with The Almanac. When it's on, Sotto keeps a private copy of your dictations on this Mac for The Almanac to search, one file per day. Voice Notes and recaps are never shared, and anything you delete in Sotto is removed from the copy first. Turning the switch off, or turning History off, deletes the copy. It's off until you turn it on.</li>
+<li>Small fixes and tidying under the hood.</li>
+</ul>
+<p>sha256 9a936fa06411d329f39b97f64d190f359e99b1fe8336ca1eb43903500b732149</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.11/Sotto-0.3.11.dmg" length="36937518" type="application/octet-stream" sparkle:edSignature="z8fMn6m/aR++ao17xHnfrMxxQ7C2vn8iohIs+PhTUf6wZbE5850buqw07aW/IHV5s78wLni594Js61mx8ediDA=="/>
+    </item>
