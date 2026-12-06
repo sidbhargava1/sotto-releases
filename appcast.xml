@@ -5,6 +5,27 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/sotto-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Sotto 0.3.10</title>
+      <pubDate>Sun, 06 Dec 2026 15:52:13 +0000</pubDate>
+      <sparkle:version>0.3.10</sparkle:version>
+      <sparkle:shortVersionString>0.3.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The menu bar menu now has History where Dictionary was. Dictionary is still in the Sotto window (⌘6).</li>
+<li>Editing a dictionary word with no "heard as" spellings now tells you to add what Sotto hears, so it's replaced every time. Without one, the spelling is only a hint to cleanup.</li>
+<li>A dictionary file saved with Windows line endings is cleaned up the next time you save from the Dictionary pane.</li>
+<li>Voice Notes: if a save fails, Sotto tries again and then keeps the note as spoken, rather than losing it. If only the end of a paused note couldn't be saved, it says "Noted — ending not saved". A save problem with an older note now waits until you finish the current one, then shows.</li>
+<li>Renaming a snippet whose old file can't be removed keeps the row open and tells you, so the old phrase doesn't keep firing without you knowing.</li>
+<li>The orb catches up faster when you switch between light and dark, including after waking the Mac.</li>
+<li>Quitting no longer waits on a Voice Note you stopped more than 15 seconds earlier.</li>
+<li>Small fixes and tidying under the hood.</li>
+</ul>
+<p>sha256 49c18d947a12676fa21a60a299b83338cf4da683a530fcec690832a5674a3b0a</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.10/Sotto-0.3.10.dmg" length="36871970" type="application/octet-stream" sparkle:edSignature="mF8AT9Xj/y5z8/cWjmwjerZcu0Cmu+8b83Lsv6jftsr9opYo35TQN9g4AEP0ru2lcQLpevpo52/750JfESMPBA=="/>
+    </item>
+    <item>
       <title>Sotto 0.3.9</title>
       <pubDate>Tue, 20 Oct 2026 03:05:02 +0000</pubDate>
       <sparkle:version>0.3.9</sparkle:version>
