@@ -5,6 +5,21 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/sotto-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Sotto 0.3.13</title>
+      <pubDate>Mon, 07 Dec 2026 16:16:40 +0000</pubDate>
+      <sparkle:version>0.3.13</sparkle:version>
+      <sparkle:shortVersionString>0.3.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>New in Settings › General: Open-ended notes. Turn it on and press ⌥⇧N to start a note with no time limit; your words appear above the orb as you speak, and pressing ⌥⇧N again finishes it. Long notes are tidied in parts afterwards, and a note that's only partly tidied says so in the Notes pane. If a note can't be saved, it stays open with Try Again and Copy. It's off until you turn it on.</li>
+<li>Small fixes and tidying under the hood.</li>
+</ul>
+<p>sha256 91190e2c31d0127c792bb10114d39015a03d12e89e29cb1028730ec650c78648</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.13/Sotto-0.3.13.dmg" length="37339853" type="application/octet-stream" sparkle:edSignature="lIk0PaxOul0K2Ngl1/2AhGEiu7fMUETaCOeRWiWIm/O6VzAHPB6iMRSRhUwyZTjSAWraKbAp4nULnWX3QcSIDQ=="/>
+    </item>
+    <item>
       <title>Sotto 0.3.12</title>
       <pubDate>Mon, 07 Dec 2026 00:01:15 +0000</pubDate>
       <sparkle:version>0.3.12</sparkle:version>
