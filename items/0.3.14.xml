@@ -1,0 +1,16 @@
+    <item>
+      <title>Sotto 0.3.14</title>
+      <pubDate>Mon, 07 Dec 2026 19:45:19 +0000</pubDate>
+      <sparkle:version>0.3.14</sparkle:version>
+      <sparkle:shortVersionString>0.3.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Open-ended notes: long notes are now tidied in parts while you're still speaking, so pressing Done finishes much faster. Tidying pauses on its own when the Mac is running hot, in Low Power Mode, or when your words are slow to appear.</li>
+<li>Open-ended notes: other background work, like Yesterday's recap, now waits until the note is finished instead of running alongside it.</li>
+<li>Small fixes and tidying under the hood.</li>
+</ul>
+<p>sha256 9010af8c48a879b00aab3022ab53db4aee8f39799c733c5897f780b7282e926a</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.14/Sotto-0.3.14.dmg" length="37452469" type="application/octet-stream" sparkle:edSignature="bYoqbmWl9i93vSdRUrhSztu+j1jJsNs/GlwYeo37Epy+onYPF1nMRSmXPsOxp99eLdbuxCnPjMtDD2gG2NCbBw=="/>
+    </item>
