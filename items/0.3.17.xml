@@ -1,0 +1,14 @@
+    <item>
+      <title>Sotto 0.3.17</title>
+      <pubDate>Wed, 09 Dec 2026 16:12:33 +0000</pubDate>
+      <sparkle:version>0.3.17</sparkle:version>
+      <sparkle:shortVersionString>0.3.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Fixed an empty note panel that appeared on the right of the screen with every dictation and couldn't be closed.</li>
+</ul>
+<p>sha256 5260d5364e12b78de405d7bc100bec2009e042988fae3690ff73f427afb10dab</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.17/Sotto-0.3.17.dmg" length="37616165" type="application/octet-stream" sparkle:edSignature="qFuw5lzVyr+f/+ccR+C1dALmjI1m/CpaJjJ1pzLGvlCqEhH0As/Xojq3ozZ0vwA5aQDLGG/N95T3iiwUGawMBQ=="/>
+    </item>
