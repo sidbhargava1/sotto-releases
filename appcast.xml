@@ -5,6 +5,25 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/sotto-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Sotto 0.3.15</title>
+      <pubDate>Wed, 09 Dec 2026 01:16:38 +0000</pubDate>
+      <sparkle:version>0.3.15</sparkle:version>
+      <sparkle:shortVersionString>0.3.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Open-ended notes now start from the Note key: with the setting on, tap the Note key to begin and press it again when you're done. ⌥⇧N is gone.</li>
+<li>While you speak, the note is written into a panel that slides in from the right edge of the screen. New words appear in a lighter tone and darken as each part is tidied.</li>
+<li>When you finish, the panel stays up with the whole note so you can read it back. Choose Open in Notes to see it in the Notes pane, or Close. You can also close it from the menu with Close Note Panel.</li>
+<li>If you quit while a note still has unsaved words, Sotto tries once more to save them and then asks before quitting, with an option to copy them first.</li>
+<li>Return now chooses the default button on the History turn-off alert, and Esc chooses Keep Existing.</li>
+<li>Small fixes and tidying under the hood.</li>
+</ul>
+<p>sha256 54c335ceb4a8dc93592cfd499c668edd61e8c70d8263445acd54be1c077823e2</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.15/Sotto-0.3.15.dmg" length="37547145" type="application/octet-stream" sparkle:edSignature="4aVA14ZiTap8dHNhAJc/xrwERc5GNcHzljCMYvHo2mw2/8F35Ez00AxFmRvxS20XRd7SLt/qYbn/r/xIFMF2BQ=="/>
+    </item>
+    <item>
       <title>Sotto 0.3.14</title>
       <pubDate>Mon, 07 Dec 2026 19:45:19 +0000</pubDate>
       <sparkle:version>0.3.14</sparkle:version>
