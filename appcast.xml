@@ -5,6 +5,21 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/sotto-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Sotto 0.3.16</title>
+      <pubDate>Wed, 09 Dec 2026 06:03:44 +0000</pubDate>
+      <sparkle:version>0.3.16</sparkle:version>
+      <sparkle:shortVersionString>0.3.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Open-ended notes: the mascot's pen now visibly writes while you speak. On some Macs it moved so slowly it looked frozen.</li>
+<li>Small fixes and tidying under the hood.</li>
+</ul>
+<p>sha256 87dcd509460c37e97ad40939088a2560b9b0afbab12de045551e03685d2a3699</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.16/Sotto-0.3.16.dmg" length="37550727" type="application/octet-stream" sparkle:edSignature="3rlfp5R59fuxwiiyxh5EHo8QPvOtAM+v64RrEH2j4NoUix0h072GrZV5uchsh8YEdQvtcyVKV5LpvUx15UgYAg=="/>
+    </item>
+    <item>
       <title>Sotto 0.3.15</title>
       <pubDate>Wed, 09 Dec 2026 01:16:38 +0000</pubDate>
       <sparkle:version>0.3.15</sparkle:version>
