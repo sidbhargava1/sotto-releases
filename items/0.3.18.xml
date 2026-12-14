@@ -1,0 +1,15 @@
+    <item>
+      <title>Sotto 0.3.18</title>
+      <pubDate>Mon, 14 Dec 2026 18:04:47 +0000</pubDate>
+      <sparkle:version>0.3.18</sparkle:version>
+      <sparkle:shortVersionString>0.3.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The mascot's mouth and glow now settle at the right speed when you stop talking, and its eyes look up about a second later, as they should. On some Macs they were three times slower.</li>
+<li>Small fixes and tidying under the hood.</li>
+</ul>
+<p>sha256 0f229c340f65365081b3b31f1c4103dbeb203642d219b3eda13762caf5608abe</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.18/Sotto-0.3.18.dmg" length="37614612" type="application/octet-stream" sparkle:edSignature="Tpr/JsAvLoJiDMVoaOmsa92OnNVcOQmiBnXRktsV6A1I6TQW2mDpOG8cWlLf5Ty+t2eH6ma4jC8YUxHas5ibDw=="/>
+    </item>
