@@ -5,6 +5,23 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/sotto-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Sotto 0.3.19</title>
+      <pubDate>Wed, 16 Dec 2026 05:47:59 +0000</pubDate>
+      <sparkle:version>0.3.19</sparkle:version>
+      <sparkle:shortVersionString>0.3.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>The note panel can now get out of your way. The small arrow at its top right switches between the full panel and a short strip showing your last three lines, so you can click what's behind it.</li>
+<li>The – button tucks the panel away completely while you keep talking. Only the recording pill stays, at the bottom of the screen; click Note on the pill to bring the panel back with everything you said.</li>
+<li>The menu has a Note Panel item to pick the size, and each new note opens at the size you used last.</li>
+<li>Small fixes and tidying under the hood.</li>
+</ul>
+<p>sha256 40ec1b9a83e05a7f79274e90f9d9c90e29bb66e34a15cf95f9387c1a897abfbc</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.19/Sotto-0.3.19.dmg" length="37716754" type="application/octet-stream" sparkle:edSignature="91BLqiSFKRMyiKb/xQF98M4KZbppTilGo5geKeeGcl5zn5IWLS7yWPlKEfvXtqjTHEuMlLGdW0r5whDj4IoFCg=="/>
+    </item>
+    <item>
       <title>Sotto 0.3.18</title>
       <pubDate>Mon, 14 Dec 2026 18:04:47 +0000</pubDate>
       <sparkle:version>0.3.18</sparkle:version>
