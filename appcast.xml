@@ -5,6 +5,20 @@
     <link>https://raw.githubusercontent.com/sidbhargava1/sotto-releases/main/appcast.xml</link>
     <language>en</language>
     <item>
+      <title>Sotto 0.3.20</title>
+      <pubDate>Thu, 17 Dec 2026 02:11:46 +0000</pubDate>
+      <sparkle:version>0.3.20</sparkle:version>
+      <sparkle:shortVersionString>0.3.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<ul>
+<li>Fixed the mascot and its Pause and Stop buttons disappearing behind the note panel after you clicked the panel, for example to shrink it.</li>
+</ul>
+<p>sha256 5f86d37ef23324bbbbd405c20c631bd5a87675f542aa3b64b990cb9a0e9bf9fe</p>
+      ]]></description>
+      <enclosure url="https://github.com/sidbhargava1/sotto-releases/releases/download/v0.3.20/Sotto-0.3.20.dmg" length="37720331" type="application/octet-stream" sparkle:edSignature="agNodoaki9GSvG9P3eXrbHou3yNrav77UpVqcTD9cwcxHUhkZB8RdWx+bYqUxa0oy1laAHCQGjRKySHZF2BDDw=="/>
+    </item>
+    <item>
       <title>Sotto 0.3.19</title>
       <pubDate>Wed, 16 Dec 2026 05:47:59 +0000</pubDate>
       <sparkle:version>0.3.19</sparkle:version>
